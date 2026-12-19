@@ -1,0 +1,6 @@
+interface:
+  display_name: "unslop-anything"
+  short_description: "指定した既存画面の操作性とアクセシビリティを読み取り専用で確認"
+  default_prompt: "$unslop-anything で指定した画面の主な操作をレビューしてください。"
+policy:
+  allow_implicit_invocation: false
